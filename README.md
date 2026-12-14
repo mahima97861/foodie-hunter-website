@@ -1,4 +1,4 @@
-# 🍔 Foodie Hunter - Food Discovery & Restaurant Explorer
+# 🍔 Foodie Hunter - Food Discovery & Restaurant Explorers
 
 ## 📖 Overview
 
